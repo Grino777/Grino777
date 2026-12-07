@@ -17,7 +17,7 @@ I develop backend services with **Go (Golang)**, focusing on clean architecture,
 [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
 [![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org/)
 [![Redis](https://skillicons.dev/icons?i=redis)](https://redis.io/)
-[![MariaDB](https://skillicons.dev/icons?i=mariadb)](https://mariadb.org/)
+![MySQL](https://skillicons.dev/icons?i=mysql)
 [![SQLite](https://skillicons.dev/icons?i=sqlite)](https://www.sqlite.org/)
 [![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com/)
 [![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
