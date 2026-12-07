@@ -29,11 +29,9 @@ I develop backend services with **Go (Golang)**, focusing on clean architecture,
 
 ### 📊 GitHub Stats
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=grino777&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)](https://github.com/grino777)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=grino777&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=grino777&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/grino777)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=grino777&theme=tokyonight&hide_border=true)](https://github.com/grino777)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=grino777&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
